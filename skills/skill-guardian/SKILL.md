@@ -13,7 +13,7 @@ _v1.1 (2026-11-09): app 'in use' marker files (`.in_use/`) are ignored, so using
 
 **Purpose:** every skill, plugin or connector you add goes through the same workflow used in the 9 Nov 2026 audit, automatically, up to a ready-to-save result. You only click Save, Connect or Disable.
 
-**User settings (chosen 2026-11-09):** daily check plus on demand · full auto to ready-to-save · allowed repairs: restore missing files, security fixes, upgrade to the author's newer version, clean rebuild, prefer the best available version · results in Drive, phone alert only when action is needed.
+**Default settings (change to suit you):** daily check plus on demand · full auto up to ready-to-save · allowed repairs: restore missing files, security fixes, upgrade to the author's newer version, clean rebuild, prefer the best available version · results saved to your storage folder, alert only when action is needed.
 
 **Plain language always:** the user is not a software engineer. Explain every finding and decision simply.
 
@@ -27,7 +27,7 @@ _v1.1 (2026-11-09): app 'in use' marker files (`.in_use/`) are ignored, so using
 - Never print, copy or store API keys or other secrets.
 
 ## Where state lives
-Google Drive folder **"AI Resource Intelligence"** (id `1nmAzMoPuvE7OgzuXDIyuGGBWKqB8ByXP`):
+A storage folder the user chooses on the first run (for example a Google Drive folder named **"AI Resource Intelligence"**, or a local folder). Ask for it once and remember it:
 - `guardian/skill_snapshot.tsv`: last known inventory (key, origin, plugin, name, content hash)
 - `guardian/connectors_snapshot.json`: last known plugins and connectors with their states
 - `guardian/baselines/<skill>.yaml`: reviewed-finding records per skill
